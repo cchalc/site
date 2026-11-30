@@ -50,6 +50,16 @@
         }
       ]
     },
+    "5066e77wdzkd6bqvq53cznnssa": {
+      "slug": "why-electric-checked-hop-by-hop",
+      "versions": [
+        {
+          "version": 1,
+          "at": "2026-11-30T00:00:00Z",
+          "hash": "sha256:b9e65f8f24f7d0e06ad4e398ecbacd01e3f884b41645d9569f28d3f31a3cc915"
+        }
+      ]
+    },
     "56hvv6sq73c48anpy1q37v4xtx": {
       "slug": "lakebase-hop-by-hop",
       "versions": [

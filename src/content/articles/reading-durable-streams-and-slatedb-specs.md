@@ -1,9 +1,10 @@
 ---
 title: Reading the Durable Streams and SlateDB specs
 description: I read the Durable Streams DRAFT and SlateDB's specs separately, for what each guarantees and what it leaves to implementers. I'm excited by SlateDB's specs.
-pubDate: 2026-11-30
+pubDate: 2026-12-08
 tags: [lakebase, lakebase-series, durable-streams, slatedb, electric]
-draft: true
+draft: false
+blygId: 548syn0w2105zc67e414gr9j44
 ---
 
 *Lakebase, part 5 of 5.* Two close reads, kept apart: what a DRAFT protocol guarantees versus what it only permits, and why I'm excited by SlateDB's specs.

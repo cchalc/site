@@ -60,6 +60,16 @@
         }
       ]
     },
+    "548syn0w2105zc67e414gr9j44": {
+      "slug": "reading-durable-streams-and-slatedb-specs",
+      "versions": [
+        {
+          "version": 1,
+          "at": "2026-12-03T06:07:27Z",
+          "hash": "sha256:68e1daca9061cf2d0269b671109220f6d8769edd374575ef06ff4e44cf16df9f"
+        }
+      ]
+    },
     "56hvv6sq73c48anpy1q37v4xtx": {
       "slug": "lakebase-hop-by-hop",
       "versions": [

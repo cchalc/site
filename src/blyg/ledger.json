@@ -80,6 +80,16 @@
         }
       ]
     },
+    "6038b7rrghg06pe5cbsgtp8hqv": {
+      "slug": "comet-is-a-platform-choice",
+      "versions": [
+        {
+          "version": 1,
+          "at": "2026-12-07T22:27:20Z",
+          "hash": "sha256:ebdcfb91bd3be9886bb422c32ebe92ea30990a8a134a71076a31c7533aa025a0"
+        }
+      ]
+    },
     "6awt8rb2qvbv7e922w2k3z6ev5": {
       "slug": "notes-and-articles",
       "versions": [

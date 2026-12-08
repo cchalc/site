@@ -67,8 +67,8 @@ zone. The one public attempt I found, a 2024 [GitHub
 issue](https://github.com/apache/datafusion-comet/issues/190) on DBR
 13.3, hit a `NoSuchMethodError` on a scan node's `copy` method. A
 maintainer merged a change to that call, the error moved to a different call, and the issue was closed as
-not planned. Comet may not fully work on proprietary Spark forks. I
-haven't seen anyone report a working setup on a current runtime.
+not planned. Comet doesn't promise to work on vendor Spark builds like
+DBR, and I haven't seen anyone report a working setup on a current runtime.
 
 ## What happens to your UDFs
 
@@ -84,11 +84,11 @@ Comet has more paths, and most of them have a warning label:
 
 | UDF kind | Comet 1.2 | Databricks |
 |---|---|---|
-| Scala/Java scalar | runs inside Comet's pipeline | Spark, not Photon |
-| Hive UDF | falls back to Spark | Spark, not Photon |
-| Python row UDF | falls back to Spark | Spark, not Photon |
-| `mapInArrow` / `mapInPandas` | experimental, off by default, Spark 4.0+ | Spark, not Photon |
-| scalar Arrow UDF | experimental, source build, Spark 4.1+ | Spark, not Photon |
+| Scala/Java scalar | runs inside Comet's pipeline | supported (runs on Spark) |
+| Hive UDF | falls back to Spark | supported (runs on Spark) |
+| Python row UDF | falls back to Spark | supported (runs on Spark) |
+| `mapInArrow` / `mapInPandas` | experimental, off by default, Spark 4.0+ | supported (runs on Spark) |
+| scalar Arrow UDF | experimental, source build, Spark 4.1+ | supported (runs on Spark) |
 | Rust native UDF | experimental, unsupported API | none I found |
 | governed Python UDF in Unity Catalog | none I found | isolated, governed |
 
@@ -228,7 +228,7 @@ engine on the other.
 The number going around is that Photon is about four times faster than
 tuned Comet (7,508 / 1,892, about 4.0). It traces back to one [10 TB
 TPC-DS-derived suite](https://quanton.dev/benchmarks/) published by
-Onehouse, which sells a competing engine: Photon on DBR 19 at 1,892
+Onehouse, which makes the Quanton engine: Photon on DBR 19 at 1,892
 seconds, tuned Comet 1.2 at 7,508. It isn't an audited result. The table
 puts Photon on Spark 4.2 and Comet on 4.1.3. DBR 19 is actually Spark
 4.3. The page doesn't give Photon's configuration, and two of Comet's

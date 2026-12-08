@@ -76,7 +76,7 @@ I'd build a prototype on this architecture. I'd also draw a large box around the
 
 The database may fit in the sandbox. The responsibility doesn't.
 
-Next: Reading the Durable Streams and SlateDB specs.
+Next: [Reading the Durable Streams and SlateDB specs](/articles/reading-durable-streams-and-slatedb-specs/).
 
 ## Sources
 

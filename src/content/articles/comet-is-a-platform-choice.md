@@ -1,7 +1,7 @@
 ---
 title: "Comet vs Photon is a platform choice, not an engine swap"
 description: "Apache DataFusion Comet 1.2 against Databricks execution: where each can run, what happens to your UDFs and Iceberg tables, and why the 4x number isn't a finding yet. Part 1 of 2; status as of 2026-12-07."
-pubDate: 2026-12-15
+pubDate: 2026-12-10
 tags: [databricks, rust, unity-catalog]
 draft: false
 blygId: 6038b7rrghg06pe5cbsgtp8hqv

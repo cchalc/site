@@ -2,6 +2,7 @@
 title: "One Lakebase row, from commit to warehouse to app"
 description: "I follow one Lakebase row to the warehouse and out to an app, on Databricks Lakebase and Neon.com, and ask who checks each read. Status as of 2026-11-24."
 pubDate: 2026-11-24
+updatedDate: 2026-12-14
 tags: [lakebase, lakebase-series, postgres, databricks, neon, unity-catalog, logical-replication]
 draft: false
 blygId: 4gfc5q43h099kz73rwm3yswr94
@@ -25,7 +26,7 @@ A naming trap first. On Databricks, "sync" means synced tables, which copy Unity
 - **Out, Beta and Preview.** Lakehouse Sync went Beta on 2026-03-12, continuously replicating Lakebase Postgres tables into Unity Catalog Delta tables with change data capture (CDC). Lakebase Change Data Feed went Public Preview on 2026-05-12 ([Lakebase release notes](https://docs.databricks.com/aws/en/release-notes/lakebase)). Nothing says whether that's one feature or two. I think it's one link under two names, and I count it once.
 - **In again, now GA.** LTAP Direct Writes speeds up synced-table loads by writing straight to storage. It went Beta on 2026-08-25 and GA on 2026-11-18. It runs lake to Postgres only, so it isn't on my row's way out.
 
-So both GA arrows point into Postgres, and the one that carries my row out is still Preview. No arrow has a published freshness figure. Lakehouse//RT, in Private Preview, reads registered Lakebase data from the warehouse side: it reads the columnar copy, asks Postgres for the current log sequence number (LSN), and merges recent changes from the pageserver. That's a query path, not an arrow, so I leave it off the list.
+So both GA arrows point into Postgres, and the one that carries my row out is still Preview. No arrow has a published freshness figure. Lakehouse//RT, in ~~Private Preview~~ Beta (updated 2026-12-14), reads registered Lakebase data from the warehouse side: it reads the columnar copy, asks Postgres for the current log sequence number (LSN), and merges recent changes from the pageserver. That's a query path, not an arrow, so I leave it off the list.
 
 LTAP (Lake Transactional/Analytical Processing) serves both workloads "from a unified data storage layer in the lake, under one governance model", as a single logical copy. As I read it, that's one logical dataset in two physical forms: Postgres pages for transactional reads, Parquet for analytical engines. Storage transcodes the rows into Parquet's columnar layout as they land in the lake. I found no separate release status for that step.
 

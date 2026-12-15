@@ -47,6 +47,11 @@
           "version": 1,
           "at": "2026-11-24T00:00:00Z",
           "hash": "sha256:1b07b82cf94f62b32db051e2f434485d3fc68ba12e56adcb315f16ef7a8c50c0"
+        },
+        {
+          "version": 2,
+          "at": "2026-12-15T06:43:33Z",
+          "hash": "sha256:5cadd387f696259d90dcc8cf00632fbfa1df4587349ee3f28e578ef84f81953e"
         }
       ]
     },
@@ -82,6 +87,11 @@
           "version": 1,
           "at": "2026-10-28T00:00:00Z",
           "hash": "sha256:be54905083977581f4a4592288f38bbf5ff10ea0b8fa8b5f42d3e004f4beb4b4"
+        },
+        {
+          "version": 2,
+          "at": "2026-12-15T06:43:33Z",
+          "hash": "sha256:11237c8e019099fb879d717e9c09496aef3a49f07c81e0b2e4646856ecdab731"
         }
       ]
     },

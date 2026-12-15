@@ -57,7 +57,9 @@ Expected conduct for recurring tasks is documented as behavior specs:
 - [`author-post-from-notes`](./.agents/behaviors/author-post-from-notes/BEHAVIOR.md)
   — turning working notes into a publishable article.
 - [`publishing-changes`](./.agents/behaviors/publishing-changes/BEHAVIOR.md)
-  — building, committing, and deploying.
+  — building, committing, and deploying. Every deploy first reviews the
+  live posts it touches, plus their series, for stale facts and fixes them
+  with a visible strikeout.
 - [`writing-style`](./.agents/behaviors/writing-style/BEHAVIOR.md)
   — the Feather & Wire voice for anything published under the author's name.
 - [`simplify-draft`](./.agents/behaviors/simplify-draft/BEHAVIOR.md)

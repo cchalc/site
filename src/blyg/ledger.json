@@ -37,6 +37,11 @@
           "version": 1,
           "at": "2026-11-10T00:00:00Z",
           "hash": "sha256:1b786cd0317476cfec30691fc096a46f03bafb73eaab2d6f7bfbfeb95b40097c"
+        },
+        {
+          "version": 2,
+          "at": "2026-12-15T07:11:28Z",
+          "hash": "sha256:3869d96345f67fd1a69fa89865e61a28e9c92b629fae9c2afddd330a837ec34c"
         }
       ]
     },

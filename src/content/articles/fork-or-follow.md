@@ -2,6 +2,7 @@
 title: Fork or follow, the two verbs under Lakebase
 description: "Lakebase branches, restores and read replicas all start as new compute on existing storage; fork or follow sets the cost. From Databricks' architecture docs."
 pubDate: 2026-11-10
+updatedDate: 2026-12-15
 tags: [lakebase, lakebase-series, postgres, neon, branching, agents]
 draft: false
 blygId: 2kjgdzks3hzde9eejeznxxs840
@@ -51,7 +52,7 @@ A follower keeps replaying the primary's WAL to stay current, and in Postgres ge
 
 So there are two layers: no data copy at creation, and replay lag for freshness. Neon's line is about a replica waking up. How far a running replica trails the primary stays open: I found no measurement of replay lag on Lakebase.
 
-Upstream Postgres 19 adds `WAIT FOR LSN`, which blocks until replay reaches a commit's LSN ([Neon's `WAIT FOR LSN` page](https://neon.com/postgresql/postgresql-19/monitoring-operations)). Postgres 19 is a release candidate, with general availability planned for 2026-11-19 ([PostgreSQL 19 RC 1 announcement](https://www.postgresql.org/about/news/postgresql-19-rc-1-released-3409/)). It is not a Lakebase feature, but it waits on exactly that gap.
+Upstream Postgres 19 adds `WAIT FOR LSN`, which blocks until replay reaches a commit's LSN ([Neon's `WAIT FOR LSN` page](https://neon.com/postgresql/postgresql-19/monitoring-operations)). Postgres 19 ~~is a release candidate, with general availability planned for 2026-11-19~~ went GA on 2026-11-19 ([PostgreSQL 19 release announcement](https://www.postgresql.org/about/news/postgresql-19-released-3449/); updated 2026-12-15). It is not a Lakebase feature, but it waits on exactly that gap.
 
 HA is the same verb with a job attached. Databricks' docs describe one primary with one to three secondaries in different availability zones, and separate standalone read replicas ([Lakebase HA docs](https://docs.databricks.com/aws/en/oltp/projects/high-availability)):
 
@@ -107,3 +108,4 @@ When a new feature shows up, I ask where its compute attaches, and whether it fo
 10. PostgreSQL Global Development Group, [PostgreSQL 19 RC 1 Released!](https://www.postgresql.org/about/news/postgresql-19-rc-1-released-3409/) (2026-10-15)
 11. Databricks docs, [High availability](https://docs.databricks.com/aws/en/oltp/projects/high-availability)
 12. Databricks docs, [Logical replication publication](https://docs.databricks.com/aws/en/oltp/projects/logical-replication-publication)
+13. PostgreSQL Global Development Group, [PostgreSQL 19 Released!](https://www.postgresql.org/about/news/postgresql-19-released-3449/) (2026-11-19)

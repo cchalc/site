@@ -2,6 +2,7 @@
 title: "Lakebase hop by hop: I think Electric's a good bet"
 description: "A dated hop-by-hop status map of Lakebase Postgres on Databricks Lakebase and Neon.com, and my labelled view that Electric is a good bet on Databricks' premise."
 pubDate: 2026-10-28
+updatedDate: 2026-12-14
 tags: [lakebase, lakebase-series, postgres, databricks, electric, agents]
 draft: false
 blygId: 56hvv6sq73c48anpy1q37v4xtx
@@ -34,14 +35,14 @@ Here the row has choices, and the docs are honest about which ones are finished.
 The generally available (GA) arrows point into Postgres:
 
 - Unity Catalog registration and synced tables, which copy Unity Catalog tables into Postgres: GA.
-- LTAP Direct Writes for synced tables, on the same inward path: listed as Beta in the [Lakebase release notes](https://docs.databricks.com/aws/en/release-notes/lakebase).
+- LTAP Direct Writes for synced tables, on the same inward path: listed as ~~Beta~~ GA since 2026-11-18 (updated 2026-12-14) in the [Lakebase release notes](https://docs.databricks.com/aws/en/release-notes/lakebase).
 
 (On Databricks, "sync" means those synced tables. It isn't the kind of sync Electric does.)
 
 The ways out of Postgres are younger:
 
 - Lakebase Change Data Feed: Public Preview.
-- Lakehouse-side querying of Lakebase (Lakehouse//RT): listed as Private Preview.
+- Lakehouse-side querying of Lakebase (Lakehouse//RT): listed as ~~Private Preview~~ Beta (updated 2026-12-14).
 
 The docs keep two more things apart, and so will I. Unity Catalog governance [applies today](https://docs.databricks.com/aws/en/oltp/projects/ltap-overview) to analytical access; transactional access is Postgres `GRANT` and `REVOKE`. And no source says which of these surfaces a given row takes, or how fresh it is when it arrives. Part 3 walks this properly.
 
